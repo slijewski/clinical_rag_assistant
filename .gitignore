@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Project specific
+data/*.db
+data/*.csv
+data/*.txt
+!data/.gitkeep
+ollama_data/*
+!ollama_data/.gitkeep
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+.env
+
+# uv
+uv.lock
+.python-version
